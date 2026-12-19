@@ -1,0 +1,39 @@
+recording,object,result
+A,bed,found
+A,chair,found
+A,coffee table,found
+A,laptop,found
+A,bag,found
+A,TV remote,found
+A,AC remote,found
+A,book,found
+A,water bottle,found
+A,basket,found
+A,mobile,found
+A,tv,missed
+A,left drawer,missed
+A,right drawer,missed
+A,hair spray,missed
+A,pouch,missed
+A,airpods,no YOLO class
+A,tissue box,no YOLO class
+A,shoes,no YOLO class
+A,cotton buds box,no YOLO class
+B,bed,found
+B,chair,found
+B,tv,found
+B,coffee table,found
+B,right drawer,found
+B,laptop,found
+B,bag,found
+B,TV remote,found
+B,AC remote,found
+B,book,found
+B,mobile,found
+B,hair spray,found
+B,pouch,found
+B,left drawer,missed
+B,airpods,no YOLO class
+B,tissue box,no YOLO class
+B,shoes,no YOLO class
+B,cotton buds box,no YOLO class

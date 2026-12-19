@@ -1,0 +1,15 @@
+object,system,shift_cm,truth,correct
+AC remote,unchanged,5,unchanged,True
+TV remote,unchanged,10,unchanged,True
+bag,moved,191,moved,True
+bed,unchanged,50,unchanged,True
+book,moved,288,moved,True
+chair,unchanged,3,unchanged,True
+coffee table,unchanged,6,unchanged,True
+laptop,moved,205,moved,True
+mobile,moved,238,moved,True
+basket,removed,-,removed,True
+water bottle,removed,-,removed,True
+hair spray,new in B,-,unchanged,False
+pouch,new in B,-,unchanged,False
+right drawer,new in B,-,unchanged,False

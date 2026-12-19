@@ -1,0 +1,9 @@
+name,p1_cm,p2_cm,note
+bag,366,361,measured
+laptop,275.6,348,measured
+book,145,147.3,measured
+mobile,138,160,measured
+TV remote,145.5,164.2,unmoved (A value)
+AC remote,341.8,330,unmoved (A value)
+chair,278,350.2,unmoved (A value)
+bed,321.5,355,unmoved (A value)
