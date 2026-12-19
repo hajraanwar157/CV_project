@@ -58,7 +58,7 @@ results/   object maps, galleries, change map, search results, demo video
 HOW TO RUN (shown for A; use B for the other recording)
 1. Calibrate: run the calibration notebook (Drive link above) on the checkerboard video.
 2. Frames:    python3 video_to_tum.py videos/A.mov A
-3. SLAM:      make A2/rgb.txt that lists the frames twice, then run
+3. SLAM:      python3 make_twopass.py A   (frames listed twice in A2/), then run
               ./Examples/Monocular/mono_tum Vocabulary/ORBvoc.txt Examples/Monocular/iphone16_3000.yaml <path>/A2
               and copy KeyFrameTrajectory.txt and CameraTrajectory.txt into A2/
 4. Poses:     python3 frames_to_poses.py A 100 6000     (for B: python3 kf_poses.py B)
